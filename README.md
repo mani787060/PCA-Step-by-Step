@@ -2,7 +2,7 @@
 
 A practical, step-by-step implementation of **Principal Component Analysis (PCA)** for dimensionality reduction, covering its mathematical foundations, manual calculations, and comparison with Scikit-Learn.
 
-## 📌 Project Overview
+## Project Overview
 
 Principal Component Analysis (PCA) is an unsupervised dimensionality reduction technique used to transform high-dimensional datasets into a smaller set of meaningful features called **principal components**.
 
@@ -10,7 +10,7 @@ In machine learning, datasets may contain several correlated features, redundant
 
 This project demonstrates the PCA workflow step by step, helping understand both the mathematical intuition and practical implementation of dimensionality reduction.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand the intuition and mathematical foundation of PCA.
 - Learn how dimensionality reduction works.
@@ -21,7 +21,7 @@ This project demonstrates the PCA workflow step by step, helping understand both
 - Compare manual PCA calculations with Scikit-Learn's implementation.
 - Visualize data after dimensionality reduction.
 
-## 📚 Concepts Covered
+## Concepts Covered
 
 ### 1. Dimensionality Reduction
 Reducing the number of input features while preserving as much relevant information as possible.
@@ -44,7 +44,7 @@ Measuring how much information (variance) each principal component captures.
 ### 7. Data Transformation
 Projecting the original dataset onto selected principal components.
 
-## 🧠 How PCA Works
+## How PCA Works
 
 PCA follows a mathematical process to identify the most informative directions in a dataset.
 
@@ -59,7 +59,7 @@ The general workflow is:
 7. Project the original data onto the selected components.
 8. Evaluate the explained variance and transformed data.
 
-## ⚙️ Mathematical Foundation
+## Mathematical Foundation
 
 ### Step 1: Standardization
 
@@ -134,7 +134,7 @@ Where:
 - \(W_k\) = Matrix containing the selected eigenvectors
 - \(Z_{\text{reduced}}\) = Transformed lower-dimensional data
 
-## 🔬 Implementation Workflow
+## Implementation Workflow
 
 ### 1. Data Preparation
 - Load and inspect the dataset.
@@ -167,7 +167,7 @@ Where:
 - Compare explained variance ratios.
 - Validate the transformed data against the manual implementation.
 
-## 🛠️ Technologies and Libraries
+## Technologies and Libraries
 
 | Technology | Purpose |
 |---|---|
@@ -177,7 +177,7 @@ Where:
 | Matplotlib | Data visualization |
 | Scikit-Learn | Standardization and PCA comparison |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 PCA-Step-by-Step/
@@ -188,7 +188,7 @@ PCA-Step-by-Step/
 
 *Note: Replace `PCA-Step-by-Step.py` with the actual Python notebook filename if it differs.*
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -224,7 +224,7 @@ python PCA-Step-by-Step.py
 
 Alternatively, open the Python notebook file in Jupyter Notebook or Google Colab if it is formatted for notebook execution.
 
-## 🔍 Key Observations
+## Key Observations
 
 - PCA reduces the number of dimensions while retaining important information.
 - Principal components are ordered according to the variance they capture.
@@ -233,7 +233,7 @@ Alternatively, open the Python notebook file in Jupyter Notebook or Google Colab
 - Explained variance helps determine an appropriate number of components.
 - Dimensionality reduction can simplify data visualization and reduce computational requirements.
 
-## ✅ Advantages of PCA
+## Advantages of PCA
 
 - Reduces the dimensionality of datasets.
 - Helps eliminate redundant and correlated information.
@@ -241,7 +241,7 @@ Alternatively, open the Python notebook file in Jupyter Notebook or Google Colab
 - Can reduce computational requirements in downstream machine learning workflows.
 - Helps address multicollinearity by transforming correlated features into orthogonal components.
 
-## ⚠️ Limitations of PCA
+## Limitations of PCA
 
 - PCA captures linear relationships and may not represent complex nonlinear patterns.
 - Principal components can be difficult to interpret because they combine original features.
@@ -249,7 +249,7 @@ Alternatively, open the Python notebook file in Jupyter Notebook or Google Colab
 - PCA is sensitive to feature scaling and outliers.
 - PCA maximizes variance, which does not necessarily mean it preserves the most predictive information for a target variable.
 
-## 📈 Applications of PCA
+## Applications of PCA
 
 PCA is commonly used in:
 
@@ -261,7 +261,7 @@ PCA is commonly used in:
 - High-dimensional data visualization.
 - Multicollinearity reduction.
 
-## 🏁 Conclusion
+## Conclusion
 
 This project provides a practical introduction to **Principal Component Analysis (PCA)** by exploring its mathematical foundations and implementation workflow.
 
