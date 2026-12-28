@@ -268,11 +268,3 @@ This project provides a practical introduction to **Principal Component Analysis
 By understanding standardization, covariance matrices, eigenvalues, eigenvectors, and explained variance, the project builds a strong foundation for dimensionality reduction and feature extraction in Machine Learning.
 
 It also highlights the importance of validating mathematical implementations against established libraries such as Scikit-Learn.
-
----
-
-**Author:** Mani Ratan
-
-**GitHub:** [mani787060](https://github.com/mani787060)
-
-**Repository:** [PCA-Step-by-Step](https://github.com/mani787060/PCA-Step-by-Step)
